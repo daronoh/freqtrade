@@ -15,7 +15,7 @@ Solve the issue: #___
 ## Quick changelog
 
 - <change log 1>
-- <change log 1>
+- <change log 2>
 
 ## What's new?
 
